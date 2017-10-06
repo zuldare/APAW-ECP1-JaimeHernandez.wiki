@@ -15,6 +15,6 @@ La práctica consiste en la implementación de los siguientes patrones:
 2. _Builder_ de la entidad dada en la retroalimentación. Debe ir con su test de pruebas.
 3. Patrón _Composite_ de la entidad dada en la retroalimentación. La entidad no puede ser cambiada de su interfaz público dado. Posee 2 métodos
 	1. Método _view()_ se visualiza la id si es una entidad y name(string) si es agrupación. Para darle una mejor visibilidad, si se trata de una entidad se mostrará _Nodo[name]_ mientras que si es una entidad, se mostrará _Hoja[Task(id)]_
-	2. De igual manera, también se implementará un método _viewBranchBrothers()_ que mostrará todos los nodos del siguiente nivel que cuelgan de una agrupación concreta, se visualizarán _Nodo[name] tiene Hoja[Task(id)]; Nodo[name] tiene Nodo[name]; ..... 
-4. Patrón _Strategy_. Bucar, comprender, explicar y realizar un ejemplo propio de su funcionamiento.
+	2. De igual manera, también se implementará un método _viewBranchBrothers()_ que mostrará todos los nodos del siguiente nivel que cuelgan de una agrupación concreta, se visualizarán _Nodo[name] tiene Hoja[Task(id)]; Nodo[name] tiene Nodo[name]; étc.
+4. [Patrón _Strategy_](https://github.com/zuldare/APAW-ECP1-JaimeHernandez/wiki/Patr%C3%B3n-Strategy). Buscar, comprender, explicar y realizar un ejemplo propio de su funcionamiento.
 
